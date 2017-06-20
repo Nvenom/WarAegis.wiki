@@ -46,67 +46,67 @@ List Of Available Skill Packs
 "Infuse your target with life, restoring $1 of their health and negating their bleeding. Healing is improved by $2% per level of Blood Union. This ability costs $3 health and $4 mana to use."
 ### SiphonBlood
 "Siphon blood from your target, dealing $1 dark damage and restoring your health for $2% of the damage dealt. Life stolen is increased by $3% per level of Blood Union. Increases Blood Union by $4."
-### Soothe"
-("Soothes your target, restoring $1 health and curing withering effects. You are only healed for $2 health from this ability."
-### ThickenBlood"
-("Thicken the blood of your target, causing them to be unable to use stamina for $1 seconds."
-### Transfuse"
-("Converts $1 health to $2 mana."
-### UndyingWill"
-("You are overcome with an undying will to survive. You cannot be killed for the next $1 seconds."
+### Soothe
+"Soothes your target, restoring $1 health and curing withering effects. You are only healed for $2 health from this ability."
+### ThickenBlood
+"Thicken the blood of your target, causing them to be unable to use stamina for $1 seconds."
+### Transfuse
+"Converts $1 health to $2 mana."
+### UndyingWill
+"You are overcome with an undying will to survive. You cannot be killed for the next $1 seconds."
 
 # [Runes and Rage](https://www.spigotmc.org/resources/heroes-premium-skill-pack-2-runes-rage-25-skills.29580/)
-### AbsorbRunes"
+### AbsorbRunes
 "Activate to absorb your weapon's imbued Runes and regain a portion of the mana spent at a $1% rate."
-### AncientRunestone"
+### AncientRunestone
 "You imbue a redstone block with an Ancient Runestone."
-### BerserkerRage"
+### BerserkerRage
 "Passive: Your attacks are filled with unyielding rage. Your physical damage is increased by $1% for every 1% of health missing. The damage increase has a maximum threshold of $2%. Your current damage increase is $3%."
-### FireRune"
+### FireRune
 "Imbue your blade with the Rune of Fire. Upon Rune application, this Rune will deal $1 fire damage to the target."
-### Frenzy"
+### Frenzy
 "Enter a crazed Frenzy for $1 seconds. While Frenzied, you deal $2% more damage and shrug off disabling effects every $3 seconds. However, during the effect, you also take $4% more damage from all sources and suffer from severe nausea."
-### GiganticRunestone"
+### GiganticRunestone
 "You imbue a redstone block with an Gigantic Runestone. Gigantic Runestones $1"
-### Headbutt"
+### Headbutt
 "Headbutt your target, dealing $1 physical damage and stunning them for $2 seconds."
-### IceRune"
+### IceRune
 "Imbue your blade with the Rune of Ice. Upon Rune application, this Rune will deal $1 magic damage and slow the target for $2 seconds."
-### ImbueRunestone"
+### ImbueRunestone
 "Imbue your held Runestone with a unique message or note!"
-### IronFist"
+### IronFist
 "Strike the ground with an iron fist, striking all targets within $1 blocks, dealing $2 damage and knocking them away from you. Targets hit will also be slowed for $3 seconds."
-### Lunge"
+### Lunge
 "Lunge towards your target! Targetting distance for this ability is increased by your Strength."
-### Maim"
+### Maim
 "You Maim your target with your axe, dealing $1 physical damage and slowing them for $2 second(s)."
-### MajorRunestone"
+### MajorRunestone
 "You imbue a redstone block with an Major Runestone. Major Runestones $1"
-### MightyBlow"
+### MightyBlow
 "Deliver a mighty blow to your target, dealing $1 physical damage."
-### MinorRunestone"
+### MinorRunestone
 "You imbue a redstone block with an Minor Runestone. Minor Runestones $1"
-### MortalWound"
+### MortalWound
 "You strike your target reducing healing by $1%, and causing them to bleed for $2 damage over $3 seconds."
-### PiercingStrike"
+### PiercingStrike
 "Extend your weapon and deliver a piercing strike, dealing $1% of your weapon damage to the target. This attack will pierce armor."
-### Provoke"
+### Provoke
 "Provoke your target for $1 seconds. Provoked targets gain $2% increased damage against you, but also take an additional $3% damage from all incoming physical attacks."
-### RechargeRunestone"
+### RechargeRunestone
 "Recharge your held Runestone to refill it's uses."
-### Runeword"
+### Runeword
 "Your target takes $1% more magic damage!"
-### Rupture"
+### Rupture
 "Deal a mighty blow to your target, dealing $1 physical damage and causing them to be wounded for the next $2 seconds. Wounded targets will take $3 bleeding damage for every block that they move during the duration." // If a target is dealt more than $4 damage from bleeding, the effect will be removed, and the target will be slowed for $5 seconds."
-### Spear"
+### Spear
 "Spear your target, pulling him back towards you and dealing $1 physical damage"
-### TimeRune"
+### TimeRune
 "Mark your current position in time for the next $1 seconds. At any point during that time you may re activate the skill to teleport yourself back to that location healing you for an amount starting at $3 ($2% of max health) and decaying towards 0 as the skills duration reaches end. If you do not reactivate the skill within the duration no healing is applied and no teleport occurs. $4 $5"
-### Toss"
+### Toss
 "Grab your target and throw them in the opposite direction! Distance thrown is determined by your Strength."
-### ToxicRune"
+### ToxicRune
 "Imbue your blade with the Rune of Toxicity. Upon Rune application, this Rune will poison the target causing $1 damage over $2 seconds."
-### VoidRune"
+### VoidRune
 "Imbue your blade with the Rune of Void. Upon Rune application, this Rune will damage the target for $1 damage and then silence them for $2 seconds."
-### Whirlwind"
+### Whirlwind
 "Unleash a furious Whirlwind for $1 seconds. While active, you strike all enemies within $2 blocks every $3 seconds for $4 physical damage. You are slowed during the effect."

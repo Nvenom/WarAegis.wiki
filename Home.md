@@ -1,7 +1,7 @@
 Welcome to the WarAegis wiki!
 
-List Of Available Skill Packs
-# [Blood and Fire](https://www.spigotmc.org/resources/heroes-premium-skill-pack-1-blood-fire-25-skills.29579/)
+#List Of Available Skill Packs
+## [Blood and Fire](https://www.spigotmc.org/resources/heroes-premium-skill-pack-1-blood-fire-25-skills.29579/)
 ### Bloodbeam
 "Surging with blood, you fire off a beam that deals $1 damage to everything in its path. $2 $3"
 ### BloodBond

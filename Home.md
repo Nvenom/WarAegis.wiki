@@ -110,3 +110,163 @@ Welcome to the WarAegis wiki!
 "Imbue your blade with the Rune of Void. Upon Rune application, this Rune will damage the target for $1 damage and then silence them for $2 seconds."
 ### Whirlwind
 "Unleash a furious Whirlwind for $1 seconds. While active, you strike all enemies within $2 blocks every $3 seconds for $4 physical damage. You are slowed during the effect."
+
+## [Songs and Serenity](https://www.spigotmc.org/resources/heroes-premium-skill-pack-3-songs-serenity-25-skills.29581/)
+### Accelerando
+"You song boons movement speed boost to all nearby party members for $1 seconds. The effect is removed on damage."
+### Awaken
+"Sacrifice a portion of your health to awaken your target, bringing them back to life."
+### Balance
+"On use, balances the percent max health of everyone in the party within a $1 block radius."
+### Battlesong
+"Play a song of battle for $1 seconds. While active, you regenerate $2 stamina for party members within $3 blocks every $4 seconds."
+### BoastfulBellow
+"Unleash a Boastful Bellow on your target, dealing $1 damage and all enemies within $2 blocks of them. Enemies hit with the ability will also have their casting interrupted."
+### Chakra
+"You restore $1 health and dispel up to $2 negative effects from all party-members within $3 blocks. You are only healed for $4 health from this ability however."
+### DoomstarRequiem
+"You start chanting the Doomstar Requiem, affecting all targets within $1 blocks. All targets hit with the Doomstar are dealt $2 magical damage and knocked back a great distance."
+### DropTheBass
+"Stops your close group members from taking fall damage for $1 seconds."
+### FullHeal
+"You restore your target to full health. However, this ability will only heal you for $1% of your max health however. Targetting distance for this ability is increased by your Wisdom level."
+### HealingBloom
+"Apply a Healing Bloom to party members within $1 blocks, healing them for $2 health over $3 seconds. You are only healed for $3 health from this effect."
+### HealingChorus
+"You sing a chorus of healing, affecting party members within $1 blocks. The chorus heals them for $2 health over $3 seconds. You are only healed for $4 health from this effect."
+### HealingSurge
+"You restore $1 health and $2% of mana/stamina to the target over $3 seconds. You are only healed for $4 health and $5% of mana/stamina from this effect."
+### Manasong
+"Play a song of mana for $1 seconds. While active, you restore $2 mana for party members within $3 blocks every $4 seconds."
+### MelodicBinding
+"You resonate melodic bindings, pulsing for $1 damage and slowing enemies within $2 blocks for $3 seconds. Your melodic bindings pulse every $4 seconds for the next $5 seconds."
+### Regrowth
+"You instantly restore $1 health to your target, and then restore an additional $2 of their health over the course of $3 seconds. Self-heal numbers are highlighted in gray."
+### Rejuvenate
+"You restore $1 health to the target over $2 seconds. You are only healed for $3 health from this effect."
+### Renewal
+"You restore $1 health to your target. You are only healed for $2 health from this ability."
+### Replenish
+"You regain $1% of your mana."
+### SacredHymn
+"Bless your target with a Sacred Hymn, restoring $1 health to your target. You are only healed for $2 health from this ability."
+### SacredTouch
+"Apply a Sacred Touch to the target, restoring $1 of their health and extinguishing any fire effects present. You are only healed for $2 health from this ability."
+### SacredWord
+"Relieves your target, restoring $1 of their health and removing any blind effects that they may have. You are only healed for $2 health from this ability."
+### Serenity
+"Call upon the forces of nature to heal allies within $1 blocks for $2 every $3 seconds for $4 seconds. $5 $6"
+### SongOfRespiration
+"You sing a song of respiration, granting water breathing to all party members within $1 blocks for $2 seconds.."
+### Voidsong
+"You create a void dealing $1 magic damage and silencing everyone within $2 blocks for $3 seconds."
+### Warsong
+"Increase the melee and bow damage of party members within $1 blocks by $2% for $3 seconds."
+
+## [Crafty and Buff](https://www.spigotmc.org/resources/heroes-premium-skill-pack-4-crafty-and-buff-25-skills.29582/)
+### Alacrity
+"Prepare the target, granting them Alacrity that increases their Dexterity by $1 for $2 minutes"
+### AssemblePickaxe
+"You gather spare parts and assemble a pickaxe."
+### Blessing
+"Bless the target, increasing their attributes by $1 for $2 minutes"
+### BruteForce
+"Grant the target BruteForce which increases their Strength by $1 for $2 minutes"
+### ChaoticStrength
+"Imbue yourself with Chaotic Strength, granting you $1 Strength, but draining your Intellect by $2 for $3 seconds."
+### Clarity
+"Bless nearby party members with the gift of clarity, increasing their mana regeneration by $1 for $2 minutes."
+### CleanseSpirit
+"Cleanse the spirit of the target, restoring $1 of their health and removing $2 random debuff(s) that does not impede movement. You are only healed for $3 health from this ability."
+### Courage
+"Encourage the target, granting them Courage that increases their Constitution by $1 for $2 minutes"
+### Deconstruct
+"Deconstructs the object you are holding"
+### DivineBlessing
+"You bestow upon your group a Divine Blessing, restoring $1 health to all nearby party members."
+### Energize
+"Replenishes $1 points of your stamina."
+### Enlightenment
+"Prepare the target, granting them Enlightenment that increases their Wisdom by $1 for $2 minutes"
+### Forage
+"You forage for food."
+### Gift
+"You teleport an item to your target."
+### Honor
+"Bring honor unto your nearby party members, increasing their mana regeneration by $1 for $2 minutes."
+### LabelChest
+"$1 of chance of renaming the item in your hand with a custom text."
+### SmeltGold
+"You can turn gold ore into a gold ingot with a $1 percent chance of getting an extra ingot"
+### SmeltIron
+"You can turn iron ore into an iron ingot with a $1 percent chance of getting an extra ingot"
+### Splendor
+"Grant the target Splendor which increases their Charisma by $1 for $2 minutes"
+### SummonBat
+"100% chance to spawn 1 Bat, $2% for 2, and $3% for 3.")
+### SummonCat
+"100% chance to spawn 1 Cat, $2% for 2, and $3% for 3.")
+### SummonHorse
+"100% chance to spawn 1 Horse, $2% for 2, and $3% for 3.")
+### SummonRabbit
+"100% chance to spawn 1 Rabbit, $2% for 2, and $3% for 3.")
+### SummonSquid
+"100% chance to spawn 1 Squid, $2% for 2, and $3% for 3.")
+### SummonSword
+You conjure a weapon.
+### TransmuteOre
+"You can transmute ores into more valuable ones."
+### Ultravision
+"You gain enhanced vision at night for $1 seconds."
+
+## [Arcane and Dreadful](https://www.spigotmc.org/resources/heroes-premium-skill-pack-5-arcane-and-dreadful-25-skills.29583/)
+### Arcaneblast"
+"You arcaneblast the target for $1 light damage."
+### ArcaneTransfer"
+"Transfer up to $1 of your harmful effects to your target."
+### BoneSpear"
+"Launch a spear of bone in front of you. The spear will travel up to $1 blocks, pass through enemies, and damage all targets hit for $2 damage."
+### Doomwave"
+"Unleash a wave of doom around you. Doomwave will launch $1 fiery ender pearls in all directions around you. Each pearl will deal $2 damage to targets hit, and teleport you to each location."
+### Drainsoul"
+"Drain the soul of your target, dealing $1 damage, and restoring $2 of your own health."
+### DreadAura"
+"Emit an aura of Dread. While active, every $1 seconds you damage all enemies within $2 blocks for $3 dark damage, and are healed for $4% of damage dealt. Requires $5 mana to activate, $6 mana per tick to maintain this effect, and you cannot heal more than $7 health in a single instance."
+### Duskblade"
+"Strike your target with a blade of dusk, dealing $1 magical damage, and restoring $2 of your own health."
+### EarthernFury"
+"You deliver a chilling strike to your target with your axe, dealing $1 physical damage and slowing them for $2 second(s)."
+### Forcepull"
+"Deal $1 physical damage and force your target towards you. The targeting distance of this ability is affected by your Intellect."
+### Forcepush"
+"Deal $1 physical damage and force your target away from you. The push power is affected by your Intellect."
+### GroupTeleport"
+"You summon your group to your location."
+### Harmtouch"
+"You deal $1 dark damage to the target, slowing them and reducing their healing by $2% for $3 seconds."
+### Impale"
+"You impale your target with your weapon, dealing $1 physical damage and slowing them for $2 seconds."
+### Megabolt"
+"Calls down multiple bolts of lightning on your target, dealing $1 damage to them and all enemies within $2 blocks."
+### Nightmare"
+"Impales the target with a spike of darkness casting them into a nightmarish state, dealing $1 damage per $2 seconds for $3 seconds. $3 $4"
+### Pulse"
+"You deal $1 damage to all enemies within $2 blocks."
+### QuantumLeap"
+"Through quantum physics, change places with your target."
+### QuiveringPalm"
+"Strike your target with a Quivering Palm dealing $1 damage and weakening the target, causing them to take $2% increased melee damage for $3 seconds. The strike also disorients the target, causing nausea."
+### Reckoning"
+"Reckon all enemies within $1 blocks, dealing $2 damage and pulling them towards you. Reckoned targets are slowed for $3 seconds. The strength of the slow is increased by your Intellect."
+### SoulLeech"
+"Leech the soul of your target, dealing $1 damage over $2 seconds. After expiring, the effect will restore your health for $3% of the damage dealt."
+### SoulSpike"
+"Impales the target's soul with a spike of negative energy, casting them into a soul shaken state for $1 seconds, dealing $2 damage. $3 $4"
+### StealEssence"
+"You steal beneficial effects from your target."
+### Teleport"
+"Teleports you somewhere close by to a party member."
+### Terror"
+"You terrify your target, impairing their movement and disabling them for $1 seconds."
+### Tremor"
+"Strike the ground with a powerful tremor, affecting all targets within $1 blocks. All targets hit with the tremor are dealt $2 physical damage and knocked back a great distance."
